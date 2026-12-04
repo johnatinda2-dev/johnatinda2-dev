@@ -40,7 +40,7 @@ Founder of **[African Scaling](https://african-scaling-site.vercel.app)** and **
 ![Glenn's GitHub stats](./profile/stats.svg)
 ![Top Languages](./profile/top-langs.svg)
 
-<!-- Cards auto-update every six hours via GitHub Actions; private contributions require GH_STATS_TOKEN -->
+<!-- Stats cards refresh automatically every six hours via GitHub Actions. Public stats work with the default token; add GH_STATS_TOKEN to repository Actions secrets to include private-repository contributions. -->
 
 ---
 
